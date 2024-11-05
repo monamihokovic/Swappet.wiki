@@ -9,10 +9,10 @@
 # Programsko inženjerstvo ak.god 2024./2025
 ## Sveučilište u Zagrebu
 ## Fakultet elektrotehnike i računarstva
-# Naziv projekta
+# Razmijeni Ulaznice
 
-##### Tim: <TG07.1>
-##### Ime tima
+##### Tim: <TG07.3>
+##### Swappet
 
 ##### Nastavnik: Vlado Sruk
 

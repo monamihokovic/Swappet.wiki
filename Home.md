@@ -3,8 +3,15 @@
 ## Fakultet elektrotehnike i računarstva
 # Razmijeni Ulaznice
 
-##### Tim: TG07.3
-##### Swappet
+##### Grupa: TG07.3
+##### Tim: Swappet
+> Ivan Vjekoslav Rođak - voditelj  
+> Goran Torbica  
+> Mona Mihoković  
+> Patrick Mraz  
+> Maja Blažok  
+> Dominik Mandić  
+> Paško Zekić  
 
 ##### Nastavnik: Vlado Sruk
 

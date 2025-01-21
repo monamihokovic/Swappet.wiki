@@ -15,6 +15,21 @@
 > * revizija baze
 > * planovi za daljnji rad i rokovi
 
+3. sastanak
+* Datum: 3. siječnja 2025.
+* Prisustvovali: Mona Mihoković, Dominik Mandić, Ivan Vjekoslav Rođak
+* Teme sastanka:
+> * razmjena ulaznica
+> * lanci razmjene
+
+4. sastanak
+* Datum: 17. siječnja 2025.
+* Prisustvovali: Mona Mihoković, Patrick Mraz, Maja Blažok, Dominik Mandić, Ivan Vjekoslav Rođak
+* Teme sastanka:
+> * zajedničko debuggiranje aplikacije
+> * dodavanje još nekih funkcionalnosti
+> * planovi za daljnji rad i rokovi
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
@@ -43,18 +58,19 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram stanja                         |        |        |        |        |        |   5h     |        |
 | Dijagram aktivnosti                     |        |        |        |        |        |    5h    |        |
 | Dijagram komponenti                     |        |        |        |        |        |        |        |
-| Rad na backendu                         |   20h  |   7h   |   10h  |    2h  |        |   7h   |        |
+| Rad na backendu                         |   20h  |   7h   |   20h  |    2h  |        |   7h   |        |
 | Ogledni dizajn aplikacije               |        |        |        |        |   3h   |        |        |
 | Rad na frontendu                        |        |        |        |   13h  |   8h   |        |        |
 | Izrada baze podataka                    |        |        |        |        |        |  4.5h  |        |
 | Izrada triggera u bazi podataka         |        |        |        |        |        |  13.5h   |        |
-| Ispitivanje programskog rješenja        |   15h  |   3h   |   5h   |   8h   |   4h   |        |        |
+| Ispitivanje programskog rješenja        |   15h  |   3h   |   6h   |   8h   |   4h   |        |        |
 | Dijagram razmještaja                    |        |        |        |        |        |        |        |
 | Rad na puštanju u pogon                 |        |   13h  |        |        |        |        |        |
 | Upute za puštanje u pogon               |        |        |        |        |        |        |        |
 | Dnevnik sastajanja                      |   1h   |        |        |        |        |        |        |
 | Zaključak i budući rad                  |   3h   |        |        |        |        |        |        |
-| GitHub i dokumentacija                  |        |        |   8.5h   |        |        |   5.5h   |        |
+| GitHub i dokumentacija                  |        |        |   9.5h   |        |        |   5.5h   |        |
+| Izrada prezentacije projekta                  |        |        |   3h   |        |        |        |        |
 
 
 # Dijagram pregleda promjena 

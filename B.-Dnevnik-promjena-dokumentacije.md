@@ -1,10 +1,13 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
-|  0.1 | Unesen predložak  |Paško | 30.10.2024. |
-|  0.2 | Analiza zahtjeva preliminarna verzija   |   Paško       |   11.12.2024.         |
-|  0.2 | Analiza zahtjeva preliminarna verzija   |   Paško       |   11.12.2024.         |
-|  1.1    | Preuzet novi predložak | Dominik        | 17.1.2023. |
-
+|  0.1 | Stvorena dokumentacija i unesene početne informacije  | Mona | 30.10.2024. |
+|  0.2 | Minimalna promjena strukture  | Ivan| 2.11.2024. |
+|  0.3 | Unesen predložak  |Paško | 5.11.2024. |
+|  0.4 | Analiza zahtjeva = preliminarna verzija, Opis projektnog zadatka   |   Paško       |   10.11.2024.         |
+|  0.5 | Specifikacija zahtjeva sustava = preliminarna verzija   |   Paško       |   11.12.2024.         |
+|  0.6 | Arhitektura i dizajn sustava početno unošenje |   Dominik, Mona, Goran |   11.12.2024.         |
+|  2.0    | Preuzet novi predložak | Dominik        | 17.1.2023. |
+|  2.0    | Završena reorganizacija u skladu s novim predloškom | Dominik        | 21.1.2023. |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 

@@ -17,9 +17,9 @@
 |  1.5 | Prepravak baze podataka, zbog novih tablica  | Dominik |   15.1.2024.         |
 |  1.6 | Prepravak Analize zahtjeva  te dodavanje sekvencijskih dijagrama | Paško |   17.1.2024.         |
 |  2.0    | Preuzet novi predložak | Dominik        | 17.1.2023. |
-|  2.0    | Završena reorganizacija u skladu s novim predloškom | Dominik, Mona   | 21.1.2023. |
-|  2.0    | Popunjena nova Arhitektura i dizajn sustava | Dominik, Goran   | 21.1.2023. |
-|  2.0    | Popunjena Tehnologije za implementaciju aplikacije | Mona  | 21.1.2023. |
+|  2.1    | Završena reorganizacija u skladu s novim predloškom | Dominik, Mona   | 21.1.2023. |
+|  2.2    | Popunjena nova Arhitektura i dizajn sustava | Dominik, Goran   | 21.1.2023. |
+|  2.3    | Popunjena Tehnologije za implementaciju aplikacije | Mona  | 21.1.2023. |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 

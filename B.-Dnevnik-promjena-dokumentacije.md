@@ -1,8 +1,9 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
-|  0.1 | Napravljen predložak  |Ime člana| 30.10.2023 |
-|  0.2 |                       |         |            |
-|      |                       |         |            |
+|  0.1 | Unesen predložak  |Paško | 30.10.2024. |
+|  0.2 | Analiza zahtjeva preliminarna verzija   |   Paško       |   11.12.2024.         |
+|  0.2 | Analiza zahtjeva preliminarna verzija   |   Paško       |   11.12.2024.         |
+|  1.1    | Preuzet novi predložak | Dominik        | 17.1.2023. |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija

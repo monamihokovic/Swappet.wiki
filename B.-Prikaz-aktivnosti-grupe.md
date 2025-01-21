@@ -16,13 +16,20 @@
 > * planovi za daljnji rad i rokovi
 
 3. sastanak
+* Datum: 2. prosinca 2024.
+* Prisustvovali: Mona Mihoković, Patrick Mraz, Maja Blažok, Goran Torbica, Dominik Mandić, Ivan Vjekoslav Rođak, Paško Zekić
+* Teme sastanka:
+> * roadmap za daljnji rad na projektu
+> * podjela poslova unutar grupe
+
+4. sastanak
 * Datum: 3. siječnja 2025.
 * Prisustvovali: Mona Mihoković, Dominik Mandić, Ivan Vjekoslav Rođak
 * Teme sastanka:
 > * razmjena ulaznica
 > * lanci razmjene
 
-4. sastanak
+5. sastanak
 * Datum: 17. siječnja 2025.
 * Prisustvovali: Mona Mihoković, Patrick Mraz, Maja Blažok, Dominik Mandić, Ivan Vjekoslav Rođak
 * Teme sastanka:

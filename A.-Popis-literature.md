@@ -10,4 +10,6 @@
 10. freeCodeCamp.org, https://www.youtube.com/watch?v=31KTdfRH6nY
 11. Stack Overflow, https://stackoverflow.com
 12. Online Visual Paradigm https://online.visual-paradigm.com
-
+13. https://www.britannica.com/technology/client-server-architecture (pristup 15.1.2025)
+14. https://cs.uwaterloo.ca/~m2nagapp/courses/CS446/1195/Arch_Design_Activity/ClientServer.pdf (pristup 15.1.2025)
+15. https://medium.com/nerd-for-tech/client-server-architecture-explained-with-examples-diagrams-and-real-world-applications-407e9e04e2d1 (pristup 12.11.2024)

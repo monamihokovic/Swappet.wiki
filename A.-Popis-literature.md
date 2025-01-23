@@ -13,3 +13,4 @@
 13. https://www.britannica.com/technology/client-server-architecture (pristup 15.1.2025)
 14. https://cs.uwaterloo.ca/~m2nagapp/courses/CS446/1195/Arch_Design_Activity/ClientServer.pdf (pristup 15.1.2025)
 15. https://medium.com/nerd-for-tech/client-server-architecture-explained-with-examples-diagrams-and-real-world-applications-407e9e04e2d1 (pristup 12.11.2024)
+16. https://www.fer.unizg.hr/_download/repository/UML_zadaci_za_vjezbu_-_nadopuna_sveucilisnog_prirucnika[1].pdf (pristup 23.1.2025)

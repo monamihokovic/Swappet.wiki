@@ -22,5 +22,5 @@
 |  2.3    | Popunjena Tehnologije za implementaciju aplikacije | Mona  | 21.1.2025. |
 |  2.4    | Popunjene Upute za puštanje u pogon | Goran | 21.1.2025. |
 |  2.5    | Popravljanje funkcionalnih zahtjeva i aktora | Mona | 23.1.2025. |
-
+|  2.6   | Popunjena Arhitektura komponenata i razmještaja | Dominik | 23.1.2025. |
 

@@ -38,7 +38,7 @@
 > * planovi za daljnji rad i rokovi
 
 # Plan rada
-![Ganttogram skupine](Dokumentacija/images/gantt.jpg)
+![Ganttogram skupine](https://github.com/monamihokovic/Swappet/blob/main/Dokumentacija/images/gantt.jpg)
 
 # Tablica aktivnosti
 

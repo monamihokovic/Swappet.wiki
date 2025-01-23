@@ -38,10 +38,7 @@
 > * planovi za daljnji rad i rokovi
 
 # Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+![Ganttogram skupine](Dokumentacija/images/gantt.jpg)
 
 # Tablica aktivnosti
 

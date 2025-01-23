@@ -17,7 +17,7 @@
 
 3. sastanak
 * Datum: 2. prosinca 2024.
-* Prisustvovali: Mona Mihoković, Patrick Mraz, Maja Blažok, Goran Torbica, Dominik Mandić, Ivan Vjekoslav Rođak, Paško Zekić
+* Prisustvovali: Mona Mihoković, Patrick Mraz, Maja Blažok, Goran Torbica, Dominik Mandić, Ivan Vjekoslav Rođak
 * Teme sastanka:
 > * roadmap za daljnji rad na projektu
 > * podjela poslova unutar grupe

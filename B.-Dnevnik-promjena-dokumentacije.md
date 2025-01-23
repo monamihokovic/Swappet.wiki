@@ -21,4 +21,6 @@
 |  2.2    | Popunjena nova Arhitektura i dizajn sustava | Dominik, Goran   | 21.1.2023. |
 |  2.3    | Popunjena Tehnologije za implementaciju aplikacije | Mona  | 21.1.2023. |
 |  2.4    | Popunjene Upute za puštanje u pogon | Goran | 21.1.2023. |
+|  2.5    | Popravljanje funkcionalnih zahtjeva i aktora | Mona | 23.1.2023. |
+
 

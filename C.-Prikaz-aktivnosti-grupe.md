@@ -62,15 +62,15 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram stanja                         |        |        |        |        |        |   5h     |        |
 | Dijagram aktivnosti                     |        |        |        |        |        |    5h    |        |
 | Dijagram komponenti                     |        |        |        |        |        |    3h    |        |
-| Rad na backendu                         |   20h  |   7h   |   20h  |    2h  |        |   7h   |        |
+| Rad na backendu                         |   20h  |   13h  |   20h  |    2h  |        |   7h   |        |
 | Ogledni dizajn aplikacije               |        |        |        |        |   3h   |        |        |
 | Rad na frontendu                        |        |        |        |   20h  |   20h   |        |        |
 | Izrada baze podataka                    |        |        |        |        |        |  4.5h  |        |
 | Izrada triggera u bazi podataka         |        |        |        |        |        |  13.5h   |        |
-| Ispitivanje programskog rješenja        |   15h  |   3h   |   6h   |   12h   |   8h   |        |        |
+| Ispitivanje programskog rješenja        |   15h  |   10h  |   6h   |   12h   |   8h   |        |        |
 | Dijagram razmještaja                    |        |        |        |        |        |  1h      |        |
-| Rad na puštanju u pogon                 |        |   13h  |        |        |        |        |        |
-| Upute za puštanje u pogon               |        |        |        |        |        |        |        |
+| Deployment                              |        |   21h  |        |        |        |        |        |
+| Upute za puštanje u pogon               |        |   1h   |        |        |        |        |        |
 | Dnevnik sastajanja                      |   1h   |        |        |        |        |        |        |
 | Zaključak i budući rad                  |   3h   |        |        |        |        |   1h     |        |
 | GitHub i dokumentacija                  |        |        |   12h   |        |        |   10.5h   |        |

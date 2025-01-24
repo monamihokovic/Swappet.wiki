@@ -66,7 +66,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Ogledni dizajn aplikacije               |        |        |        |        |   3h   |        |        |
 | Rad na frontendu                        |        |        |        |   20h  |   20h   |        |        |
 | Izrada baze podataka                    |        |        |        |        |        |  4.5h  |        |
-| Izrada triggera u bazi podataka         |        |        |        |        |        |  14.5h   |        |
+| Izrada triggera u bazi podataka         |        |        |        |        |        |  12.5h   |        |
 | Ispitivanje programskog rješenja        |   35h  |   10h  |   6h   |   12h   |   8h   |   4.5h     |        |
 | Dijagram razmještaja                    |        |        |        |        |        |  1h      |        |
 | Deployment                              |        |   21h  |        |        |        |        |        |

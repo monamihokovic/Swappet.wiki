@@ -49,7 +49,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 | Komponenta                              | Ivan Vjekoslav Rođak | Goran Torbica | Mona Mihoković | Patrick Mraz | Maja Blažok | Dominik Mandić | Paško Zekić |
 |-----------------------------------------|--------|--------|--------|--------|--------|--------|--------|
-| Upravljanje projektom                   |   20h  |  1.5h      |   1.5h     |   1.5h     |   1.5h     |   1.5h     |  1.5h      |
+| Upravljanje projektom                   |   20h  |  5h      |   5h     |   5h     |   5h     |   5h     |  1.5h      |
 | Opis projektnog zadatka                 |        |        |        |        |        |        |    5h  |
 | Funkcionalni zahtjevi                   |        |        |   2h   |        |        |   3h   |    2h  |
 | Opis pojedinih obrazaca                 |        |        |        |        |        |        |    5h  |

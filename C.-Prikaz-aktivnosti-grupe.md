@@ -51,9 +51,9 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 |-----------------------------------------|--------|--------|--------|--------|--------|--------|--------|
 | Upravljanje projektom                   |   7.5h   |  1.5h      |   1.5h     |   1.5h     |   1.5h     |   1.5h     |  1.5h      |
 | Opis projektnog zadatka                 |        |        |        |        |        |        |    5h  |
-| Funkcionalni zahtjevi                   |        |        |        |        |        |   3h   |    2h  |
+| Funkcionalni zahtjevi                   |        |        |   2h   |        |        |   3h   |    2h  |
 | Opis pojedinih obrazaca                 |        |        |        |        |        |        |    5h  |
-| Dijagram obrazaca                       |        |        |        |        |        |        |    12h |
+| Dijagram obrazaca                       |        |        |    1h  |        |        |        |    12h |
 | Sekvencijski dijagrami                  |        |        |        |        |        |        |    3h  |
 | Opis ostalih zahtjeva                   |        |        |        |        |        |    1h  |        |
 | Arhitektura i dizajn sustava            |   2h   |   2h   |   2h   |   2h   |   2h   |   2h   |    2h  |
@@ -73,7 +73,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Upute za puštanje u pogon               |        |        |        |        |        |        |        |
 | Dnevnik sastajanja                      |   1h   |        |        |        |        |        |        |
 | Zaključak i budući rad                  |   3h   |        |        |        |        |   1h     |        |
-| GitHub i dokumentacija                  |        |        |   9.5h   |        |        |   10.5h   |        |
+| GitHub i dokumentacija                  |        |        |   12h   |        |        |   10.5h   |        |
 | Izrada prezentacije projekta                  |        |        |   3h   |   2h   |        |        |        |
 
 

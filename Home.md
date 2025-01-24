@@ -15,7 +15,10 @@
 
 ##### Nastavnik: Vlado Sruk
 
+# Pristup aplikaciji
 
+Našoj aplikaciji možete pristupiti [ovdje](https://swappet-app-iod2.onrender.com/).
 
+Više informacija o samom projektu možete naći u našem [Wiki-ju](https://github.com/monamihokovic/Swappet/wiki), te izvorni kod na [glavnoj grani projekta](https://github.com/monamihokovic/Swappet/tree/main/IzvorniKod).
 
 

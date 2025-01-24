@@ -49,25 +49,25 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 | Komponenta                              | Ivan Vjekoslav Rođak | Goran Torbica | Mona Mihoković | Patrick Mraz | Maja Blažok | Dominik Mandić | Paško Zekić |
 |-----------------------------------------|--------|--------|--------|--------|--------|--------|--------|
-| Upravljanje projektom                   |   7.5h   |  1.5h      |   1.5h     |   1.5h     |   1.5h     |   1.5h     |  1.5h      |
+| Upravljanje projektom                   |   20h  |  1.5h      |   1.5h     |   1.5h     |   1.5h     |   1.5h     |  1.5h      |
 | Opis projektnog zadatka                 |        |        |        |        |        |        |    5h  |
 | Funkcionalni zahtjevi                   |        |        |   2h   |        |        |   3h   |    2h  |
 | Opis pojedinih obrazaca                 |        |        |        |        |        |        |    5h  |
 | Dijagram obrazaca                       |        |        |    1h  |        |        |        |    12h |
 | Sekvencijski dijagrami                  |        |        |        |        |        |        |    3h  |
 | Opis ostalih zahtjeva                   |        |        |        |        |        |    1h  |        |
-| Arhitektura i dizajn sustava            |   2h   |   2h   |   2h   |   2h   |   2h   |   2h   |    2h  |
+| Arhitektura i dizajn sustava            |   8h   |   2h   |   2h   |   2h   |   2h   |   2h   |    2h  |
 | Baza podataka                           |        |        |        |        |        |   7.5h   |        |
 | Dijagram razreda                        |        |        |        |        |        |  4.5h  |        |
 | Dijagram stanja                         |        |        |        |        |        |   5h     |        |
 | Dijagram aktivnosti                     |        |        |        |        |        |    5h    |        |
 | Dijagram komponenti                     |        |        |        |        |        |    3h    |        |
-| Rad na backendu                         |   20h  |   13h  |   20h  |    2h  |        |   7h   |        |
+| Rad na backendu                         |   50h  |   13h  |   20h  |    2h  |        |   7h   |        |
 | Ogledni dizajn aplikacije               |        |        |        |        |   3h   |        |        |
 | Rad na frontendu                        |        |        |        |   20h  |   20h   |        |        |
 | Izrada baze podataka                    |        |        |        |        |        |  4.5h  |        |
 | Izrada triggera u bazi podataka         |        |        |        |        |        |  13.5h   |        |
-| Ispitivanje programskog rješenja        |   15h  |   10h  |   6h   |   12h   |   8h   |        |        |
+| Ispitivanje programskog rješenja        |   35h  |   10h  |   6h   |   12h   |   8h   |        |        |
 | Dijagram razmještaja                    |        |        |        |        |        |  1h      |        |
 | Deployment                              |        |   21h  |        |        |        |        |        |
 | Upute za puštanje u pogon               |        |   1h   |        |        |        |        |        |

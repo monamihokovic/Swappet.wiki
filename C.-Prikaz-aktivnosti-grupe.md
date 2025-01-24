@@ -64,10 +64,10 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram komponenti                     |        |        |        |        |        |    3h    |        |
 | Rad na backendu                         |   20h  |   7h   |   20h  |    2h  |        |   7h   |        |
 | Ogledni dizajn aplikacije               |        |        |        |        |   3h   |        |        |
-| Rad na frontendu                        |        |        |        |   20h  |   8h   |        |        |
+| Rad na frontendu                        |        |        |        |   20h  |   20h   |        |        |
 | Izrada baze podataka                    |        |        |        |        |        |  4.5h  |        |
 | Izrada triggera u bazi podataka         |        |        |        |        |        |  13.5h   |        |
-| Ispitivanje programskog rješenja        |   15h  |   3h   |   6h   |   12h   |   4h   |        |        |
+| Ispitivanje programskog rješenja        |   15h  |   3h   |   6h   |   12h   |   8h   |        |        |
 | Dijagram razmještaja                    |        |        |        |        |        |  1h      |        |
 | Rad na puštanju u pogon                 |        |   13h  |        |        |        |        |        |
 | Upute za puštanje u pogon               |        |        |        |        |        |        |        |

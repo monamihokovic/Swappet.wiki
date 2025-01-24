@@ -24,4 +24,4 @@
 |  2.5    | Popravljanje funkcionalnih zahtjeva i aktora | Mona | 23.1.2025. |
 |  2.6   | Popunjena Arhitektura komponenata i razmještaja | Dominik | 23.1.2025. |
 |  2.7   | Popravljanje uključenosti ključnih funkcionalnosti u obrascima uporabe zbog promjene funkcionalnih zahtjeva  | Mona | 23.1.2025. |
-|  2.7   | Popunjen Zaključak i budući rad | Dominik| 24.1.2025. |
+|  2.8   | Popunjen Zaključak i budući rad | Dominik| 24.1.2025. |
